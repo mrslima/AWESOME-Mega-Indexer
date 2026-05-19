@@ -1,0 +1,22 @@
+# Categorias sugeridas
+
+- Meta / Índices
+- Programação
+- Web / Frontend
+- Backend / APIs
+- Infra / DevOps
+- Segurança Ética
+- IA / Dados
+- Design / UX
+- Arte / Criatividade
+- Livros / Leitura
+- Comics / Cultura Pop
+- Idiomas / Educação
+- Pesquisa / Academia
+- Games
+- Sistemas Operacionais
+- Hardware / IoT
+- Produto / Negócios
+- Mídia / Entretenimento
+- Vida / Sociedade
+- Apps / Ferramentas
